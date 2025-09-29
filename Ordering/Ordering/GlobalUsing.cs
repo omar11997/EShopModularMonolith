@@ -1,0 +1,10 @@
+﻿global using Shared.DDD;
+global using FluentValidation;
+global using Ordering.Orders.Dtos;
+global using Shared.Contracts.CQRS;
+global using Carter;
+global using Mapster;
+global using MediatR;
+global using Microsoft.AspNetCore.Builder;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.AspNetCore.Routing;
